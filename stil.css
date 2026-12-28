@@ -26,7 +26,7 @@ h1{font-size:clamp(34px,4vw,58px)}
 .stack{display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:var(--g)}
 .cell{position:relative;display:block;overflow:hidden;background:#c9cfd6 center/cover;min-height:0}
 .wall>.cell{aspect-ratio:9/16}
-.wall>.strip{grid-column:1/-1;aspect-ratio:4/1}
+.wall>.strip{grid-column:span 2;aspect-ratio:2/1}
 .cell video{position:absolute;inset:0;height:100%;object-fit:cover;transition:opacity .6s}
 .cell span{position:absolute;left:0;bottom:0;background:var(--page);padding:5px 12px 1px 0;font-size:14px;font-weight:560;line-height:1.35}
 .cell:hover span,.cell:focus-visible span{text-decoration:underline;text-underline-offset:.2em}
@@ -68,6 +68,7 @@ dt{opacity:.78}dd{font-weight:560}
 
 .c-zest{--bg:#ff5a1f;--fg:#1d0d06}
 .c-five{--bg:#0b0c10;--fg:#f1ede4}
+.c-camp{--bg:#e9e5d9;--fg:#131c2e}
 .c-lub{--bg:#2b2a33;--fg:#f6eef2}
 .c-forma{--bg:#0b444e;--fg:#e9f5f4}
 .c-inv{--bg:#ffd9c7;--fg:#4a1029}
